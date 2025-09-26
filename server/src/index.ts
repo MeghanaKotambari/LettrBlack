@@ -1,6 +1,8 @@
 import { group } from "console";
 import express from "express";
 import type { Request, Response } from "express";
+import newsRoutes from "./routes/news.route";
+
 
 import groupRoute from "./routes/group.route";
 import noteRoute from "./routes/notes.route";
@@ -17,6 +19,9 @@ import { AuthRoute } from './routes/AuthRouter';
 import dotenv from 'dotenv';
 import { ConnectDb } from "./config/dbconn";
 import { UserRoute } from "./routes/UsersRoute";
+
+app.use("/api/news", newsRoutes);
+
 
 
 

@@ -1,9 +1,12 @@
+import LoginPage from "./components/LoginPage"
+import SignupPage from "./components/SignUpPage"
 
 
 const App = () => {
   return (
     <div>
-      <h1 style={{textAlign:"center"}}>LettrBlack</h1>
+     <SignupPage/>
+     <LoginPage/>
     </div>
   )
 }
